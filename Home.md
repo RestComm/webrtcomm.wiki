@@ -1,1 +1,1 @@
-Test
+For Quick Start guide on WebRTComm library, please refer to: https://github.com/RestComm/webrtcomm/wiki/Restcomm-WebRTComm-Quick-Start
