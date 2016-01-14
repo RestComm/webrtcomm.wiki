@@ -1,4 +1,6 @@
-This tutorial will show you how to integrate Restcomm WebRTComm SDK into your Web Apps to tap into the Restcomm telecom capabilities. WebRTComm is a Javascript library that uses WebRTC for media and JAIN SIP for signalling and exposes a simple a yet efficient API to add communication features in your Web App like calls and text messages.
+This tutorial will show you how to integrate Restcomm WebRTComm JavaScript library into your Web Apps to tap into the Restcomm telecom capabilities. WebRTComm uses WebRTC for media (audio and video) and JAIN SIP for signaling and exposes an efficient API to add communication features in your Web App like calls and text messages.
+
+**IMPORTANT NOTE:** WebRTComm library offers a relatively low-level API. We encourage interested developers to use the new higher level, Twilio compatible Web SDK found at: https://github.com/RestComm/restcomm-web-sdk instead that hides most of the complexity and offers a simple and easier to user API.
 
 ### Prerequisites
 
@@ -12,7 +14,7 @@ Here you have two alternatives:
 * Don't perform a local installation and use RaaS (Restcomm as a Service) on the cloud.
 * Install the latest Restcomm Docker image locally (i.e. `$ docker pull mobicents/restcomm` to get it from docker hub). For more information please check https://github.com/RestComm/Restcomm-Docker#restcomm-docker-image. If you aren't familiar with docker you can have a quick intro here https://www.docker.com/
 
-### 2. Restcomm WebRTComm SDK
+### 2. Restcomm WebRTComm library
 
 Once you have installed the Restcomm platform (or you are using RaaS) you are ready to start taking advantage of Restcomm's features from your Web Apps. What you need to do is clone the WebRTComm GitHub repository from: https://github.com/RestComm/webrtcomm:
 
@@ -20,7 +22,7 @@ Once you have installed the Restcomm platform (or you are using RaaS) you are re
 
 #### Use the existing sample Web App, 'Hello World'
 
-To illustrate the SDK, we'll be using a sample App provided in the repo, called `hello-world`:
+To illustrate the library, we'll be using a sample App provided in the repo, called `hello-world`:
 
 * Edit `index.html` inside hello-world sample in the local repo: `$WEBRTCOMM/samples/hello-world`.
 * Search for string *CHANGEME* and perform required changes in the Restcomm instance IP address/domain name. This will depend on which alternative you picked above for Restcomm: a. if you used RaaS then you don't need to update the IP address (i.e. the RaaS domain name is used by default). b. if you used the Docker image then you should use the local IP address that Restcomm uses when coming up: 
@@ -88,7 +90,7 @@ function call()
    ...
 ```
 
-Now the real fun begins: you can call the same number using the the Restcomm Web SDK from yet another browser window and start a conference between the two (remember that you need to have registered with different users for that)!
+Now the real fun begins: you can call the same number using the WebRTComm library from yet another browser window and start a conference between the two (remember that you need to have registered with different users for that)!
 
 That's it! Give it a try it and share your experience with the rest of the Restcomm community, or even better, jump in and get your hands dirty with the code! Here are some additional resources:
 
