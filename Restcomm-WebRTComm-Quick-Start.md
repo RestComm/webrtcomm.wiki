@@ -14,9 +14,9 @@ Here you have two alternatives:
 
 ### 2. Restcomm WebRTComm SDK
 
-Once you have installed the Restcomm platform (or you are using RaaS) you are ready to start taking advantage of Restcomm's features from your Web Apps. What you need to do is clone the WebRTComm GitHub repository from: https://github.com/Mobicents/webrtcomm:
+Once you have installed the Restcomm platform (or you are using RaaS) you are ready to start taking advantage of Restcomm's features from your Web Apps. What you need to do is clone the WebRTComm GitHub repository from: https://github.com/RestComm/webrtcomm:
 
-`$ git clone https://github.com/Mobicents/webrtcomm.git`
+`$ git clone https://github.com/RestComm/webrtcomm.git`
 
 #### Use the existing sample Web App, 'Hello World'
 
